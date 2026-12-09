@@ -82,4 +82,50 @@
                     <div class="kpi-label">Volume de Peças</div>
                     <div class="kpi-value" id="kpi-total-volume">0</div>
                 </div>
-                <div class="
+                <div class="kpi-card">
+                    <div class="kpi-label">SLA Médio</div>
+                    <div class="kpi-value" id="kpi-sla-medio">0%</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Operações com SLA 100%</div>
+                    <div class="kpi-value" id="kpi-sla-100">0</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Dias Médios</div>
+                    <div class="kpi-value" id="kpi-dias-medios">0</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Receita</div>
+                    <div class="kpi-value" id="kpi-receita">R$ 0,00</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Custo</div>
+                    <div class="kpi-value" id="kpi-custo">R$ 0,00</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Margem</div>
+                    <div class="kpi-value" id="kpi-margem">R$ 0,00</div>
+                </div>
+            </section>
+
+            <!-- Gráficos -->
+            <section class="charts-section">
+                <div class="chart-container"><h3>Operações por Estação (Top 15)</h3><canvas id="chart-stations"></canvas></div>
+                <div class="chart-container"><h3>Volume por Cliente (Top 10)</h3><canvas id="chart-clients"></canvas></div>
+                <div class="chart-container"><h3>Evolução Mensal</h3><canvas id="chart-monthly"></canvas></div>
+                <div class="chart-container"><h3>Distribuição por Modal</h3><canvas id="chart-modal"></canvas></div>
+                <div class="chart-container"><h3>Faixas de SLA</h3><canvas id="chart-sla"></canvas></div>
+                <div class="chart-container"><h3>Receita vs Custo por Estação</h3><canvas id="chart-revenue-cost"></canvas></div>
+            </section>
+
+            <!-- Insights -->
+            <section class="insights-section">
+                <h3>Insights</h3>
+                <div id="insights-container" class="insights-grid"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
